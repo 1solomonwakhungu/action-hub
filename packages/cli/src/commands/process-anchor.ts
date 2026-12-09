@@ -100,7 +100,7 @@ export function runWrapperProcess(argvTail: string[]): void {
   }
   let authenticated = false;
   let killStarted = false;
-  const preAuthStdin: Buffer[] = [];
+  const preAuthStdin: Array<Buffer | string> = [];
   const refuse = (why: string): never => {
     process.stderr.write(`__wrapper-run: ${why}\n`);
     process.exit(2);
