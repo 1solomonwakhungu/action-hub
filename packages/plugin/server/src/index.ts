@@ -88,7 +88,7 @@ const inputShape = {
     .optional()
     .describe("Identifier of a bundle to load. Required for load_bundle, or load when loading a bundle."),
   arguments: z
-    .record(z.unknown())
+    .record(z.string(), z.unknown())
     .optional()
     .describe("Arguments for execute, matching the schema returned by load."),
   server_id: z.string().optional().describe("Restrict a search to one server."),
