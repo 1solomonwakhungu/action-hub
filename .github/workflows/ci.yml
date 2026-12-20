@@ -82,3 +82,22 @@ jobs:
         run: npm run build:binary
       - name: Smoke test binary
         run: npm run smoke:binary
+
+  docker-smoke:
+    name: Docker image smoke
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build image
+        run: docker build -t action-hub:ci-smoke .
+      - name: Verify MCP stdio handshake
+        run: |
+          set -euo pipefail
+          out=$(printf '%s\n%s\n%s\n' \
+            '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"ci-smoke","version":"0.1.0"}}}' \
+            '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
+            '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}' \
+            | timeout 30 docker run --rm -i action-hub:ci-smoke)
+          printf '%s\n' "$out"
+          printf '%s\n' "$out" | grep -q '"name":"action_hub"'

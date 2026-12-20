@@ -57,10 +57,10 @@ mode ([`release-please-config.json`](../release-please-config.json),
    keeps one release PR open (`chore: release main`). It bumps the versions of
    `@action-hub/cli`, `@action-hub/core` and `@action-hub/mcp-server` in
    lockstep (the `linked-versions` plugin), updates each package's
-   `CHANGELOG.md`, the root `package-lock.json`, the plugin manifest
-   (`packages/plugin/plugin.json`), the Official MCP Registry manifest
-   (`server.json`), and every source line annotated with
-   `x-release-please-version` (for example `packages/cli/src/version.ts`).
+   `CHANGELOG.md`, the root `package-lock.json`, the plugin manifests
+   (`packages/plugin/plugin.json` and `packages/plugin/.codex-plugin/plugin.json`),
+   the Official MCP Registry manifest (`server.json`), and every source line
+   annotated with `x-release-please-version` (for example `packages/cli/src/version.ts`).
 3. Merging the release PR creates the tags and GitHub releases:
    `v<version>` for the CLI (the product release), plus `core-v<version>` and
    `mcp-server-v<version>`. The `v*` release is marked as latest so the
@@ -172,6 +172,19 @@ publish the updated registry entry with the official
 mcp-publisher login github
 mcp-publisher publish
 ```
+
+## MCP directories (Glama and Smithery)
+
+- **Glama:** [`glama.json`](../glama.json) declares `1solomonwakhungu` as the
+  repository maintainer for ownership verification, and the root
+  [`Dockerfile`](../Dockerfile) builds and starts the stdio MCP server for
+  automated inspection.
+- **Smithery:** [`smithery.yaml`](../smithery.yaml) defines the stdio
+  `startCommand`, optional `configPath` / `skillsDir` schema, and
+  `commandFunction` backed by the root `Dockerfile`. When run in an isolated
+  container with no local config mounted, Action Hub starts with an empty
+  catalog and responds cleanly to MCP `initialize` and `tools/list` requests
+  with the single `action_hub` tool.
 
 ## Third-party license notice (SQ4)
 

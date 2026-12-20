@@ -1,0 +1,11 @@
+.git
+.github
+**/node_modules
+**/dist
+dist-bin
+build
+stress
+docs
+**/*.test.ts
+**/*.test.mjs
+*.log

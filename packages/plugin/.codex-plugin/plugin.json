@@ -1,0 +1,41 @@
+{
+  "name": "action-hub",
+  "version": "0.2.0",
+  "description": "One fixed, cache-stable MCP tool with offline hybrid semantic search, lazy activation, and a shared multi-harness daemon for MCP servers and skills.",
+  "author": {
+    "name": "Solomon Wakhungu",
+    "url": "https://github.com/1solomonwakhungu"
+  },
+  "homepage": "https://1solomonwakhungu.github.io/action-hub/",
+  "repository": "https://github.com/1solomonwakhungu/action-hub",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-aggregator",
+    "tool-search",
+    "semantic-search",
+    "context-engineering",
+    "skills",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "Action Hub",
+    "shortDescription": "One cache-stable MCP tool with offline semantic search for MCP servers and skills.",
+    "longDescription": "Replaces eager MCP tool bloat with one cache-stable tool backed by offline BM25 and MiniLM hybrid search, on-demand schema loading, lazy server activation, OAuth 2.0, approval tokens, and an optional shared multi-harness daemon.",
+    "developerName": "Solomon Wakhungu",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://1solomonwakhungu.github.io/action-hub/",
+    "defaultPrompt": [
+      "Search Action Hub for a tool to open a pull request, load its schema, and show the required fields.",
+      "List the connected MCP servers in Action Hub and their main capabilities.",
+      "Search Action Hub skills and tools for triaging an issue."
+    ]
+  }
+}

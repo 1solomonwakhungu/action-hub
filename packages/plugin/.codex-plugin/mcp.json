@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "action-hub": {
+      "command": "action-hub",
+      "args": ["start"]
+    }
+  }
+}

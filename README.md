@@ -60,7 +60,7 @@ action-hub --version
 > Binaries for **macOS (`arm64`, `x64`)**, **Linux (`x64`, `arm64`)**, and **Windows (`x64`)** plus `action-hub.rb` (Homebrew formula) and `winget-manifests.tar.gz` are attached to the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest).
 >
 > <details>
-> <summary>Other install options (Homebrew formula, build from source, npm / MCP Registry status)</summary>
+> <summary>Other install options (Homebrew formula, build from source, MCP Registry & directories)</summary>
 >
 > **Homebrew (from release formula or tap):**
 > ```bash
@@ -78,7 +78,7 @@ action-hub --version
 > npm install && npm run build && npm test
 > ```
 >
-> **npm & Official MCP Registry status:** `@action-hub/cli` npm package publishing and Official MCP Registry metadata (`server.json`) are prepped in-repo and pending npm scope/token activation; see [`docs/releasing.md`](docs/releasing.md).
+> **MCP Registry & directory manifests:** Official MCP Registry (`server.json`), Glama (`glama.json`), and Smithery (`smithery.yaml`, `Dockerfile`) metadata are maintained in-repo. `@action-hub/cli` npm publishing and Official MCP Registry sync are ready once the `@action-hub` npm scope and `NPM_TOKEN` are active; see [`docs/releasing.md`](docs/releasing.md).
 > </details>
 
 ### 2. Onboard in one command (or step by step)
@@ -104,6 +104,13 @@ action-hub harness claude-code install --write
 # 3. Verify health, measure actual token savings, and inspect live hybrid search:
 action-hub doctor
 action-hub test-search "open a pull request"
+```
+
+**Or install the Codex CLI plugin** (bundles the Action Hub skill and wires `action-hub start` once `action-hub` is on your `PATH`):
+
+```bash
+codex plugin marketplace add 1solomonwakhungu/action-hub
+codex plugin add action-hub@action-hub
 ```
 
 For **Zed** and **Windsurf**, see [`docs/harness-guides.md`](docs/harness-guides.md).
