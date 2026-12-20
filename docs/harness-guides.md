@@ -140,7 +140,18 @@ Reload the window, then check the MCP panel for Action Hub.
 
 ## Codex
 
-Edit `~/.codex/config.toml` and add:
+Install the Codex CLI plugin (requires `action-hub` on your `PATH`; bundles the
+`action-hub` skill and registers `action-hub start` as the MCP server):
+
+```bash
+codex plugin marketplace add 1solomonwakhungu/action-hub
+codex plugin add action-hub@action-hub
+```
+
+If `~/.codex/config.toml` already defines `[mcp_servers.action-hub]`, that
+entry takes precedence over the plugin's server definition.
+
+Or configure Codex manually by editing `~/.codex/config.toml` and adding:
 
 ```toml
 [mcp_servers.action-hub]

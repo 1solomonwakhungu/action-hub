@@ -14,6 +14,7 @@
       "registryType": "npm",
       "identifier": "@action-hub/cli",
       "version": "0.2.0",
+      "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
       },
@@ -23,6 +24,22 @@
           "value": "start",
           "isRequired": true,
           "description": "Start Action Hub in foreground stdio MCP server mode"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "ACTION_HUB_CONFIG",
+          "description": "Optional path to servers.json (default: ~/.config/action-hub/servers.json)",
+          "format": "filepath",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ACTION_HUB_SKILLS_DIR",
+          "description": "Optional SKILL.md directory to index (default: ~/.action-hub/skills)",
+          "format": "filepath",
+          "isRequired": false,
+          "isSecret": false
         }
       ]
     }

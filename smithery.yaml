@@ -1,0 +1,27 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      configPath:
+        type: string
+        title: Config Path
+        description: Optional path to the Action Hub servers.json configuration file
+      skillsDir:
+        type: string
+        title: Skills Directory
+        description: Optional directory containing SKILL.md folders to index
+  commandFunction: |-
+    (config) => {
+      const env = {};
+      if (config && config.configPath) env.ACTION_HUB_CONFIG = config.configPath;
+      if (config && config.skillsDir) env.ACTION_HUB_SKILLS_DIR = config.skillsDir;
+      return {
+        command: "node",
+        args: ["packages/cli/dist/index.js", "start"],
+        env
+      };
+    }
+  exampleConfig: {}
