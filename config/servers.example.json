@@ -28,7 +28,10 @@
           "tokenUrl": "https://github.com/login/oauth/access_token",
           "clientIdEnv": "GITHUB_OAUTH_CLIENT_ID",
           "clientSecretEnv": "GITHUB_OAUTH_CLIENT_SECRET",
-          "scopes": ["repo", "read:org"],
+          "scopes": [
+            "repo",
+            "read:org"
+          ],
           "redirectUri": "http://127.0.0.1:7788/callback"
         }
       }
@@ -48,7 +51,10 @@
           "clientIdEnv": "SLACK_CLIENT_ID",
           "clientSecretEnv": "SLACK_CLIENT_SECRET",
           "clientAuthMethod": "client_secret_post",
-          "scopes": ["channels:read", "chat:write"],
+          "scopes": [
+            "channels:read",
+            "chat:write"
+          ],
           "redirectUri": "http://127.0.0.1:7788/callback",
           "extraAuthorizationParams": {
             "user_scope": "search:read"
@@ -71,7 +77,11 @@
           "clientIdEnv": "JIRA_CLIENT_ID",
           "clientSecretEnv": "JIRA_CLIENT_SECRET",
           "clientAuthMethod": "client_secret_post",
-          "scopes": ["read:jira-work", "write:jira-work", "offline_access"],
+          "scopes": [
+            "read:jira-work",
+            "write:jira-work",
+            "offline_access"
+          ],
           "redirectUri": "http://127.0.0.1:7788/callback",
           "audience": "api.atlassian.com",
           "extraAuthorizationParams": {
@@ -94,7 +104,9 @@
           "tokenUrl": "https://internal.example.com/oauth2/token",
           "clientId": "action-hub",
           "clientSecretEnv": "INTERNAL_CLIENT_SECRET",
-          "scopes": ["mcp.invoke"]
+          "scopes": [
+            "mcp.invoke"
+          ]
         }
       }
     },
@@ -119,19 +131,30 @@
       "transport": {
         "type": "stdio",
         "command": "npx",
-        "args": ["-y", "mcp-remote", "https://mcp.linear.app/mcp"]
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://mcp.linear.app/mcp"
+        ]
       }
     },
     {
       "id": "filesystem",
       "displayName": "Local filesystem",
       "trust": "untrusted",
-      "denyTools": ["write_file", "move_file"],
+      "denyTools": [
+        "write_file",
+        "move_file"
+      ],
       "maxOldSpaceSizeMb": 256,
       "transport": {
         "type": "stdio",
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-filesystem", "~/Projects"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-filesystem",
+          "~/Projects"
+        ]
       }
     },
     {
@@ -142,7 +165,24 @@
       "transport": {
         "type": "stdio",
         "command": "npx",
-        "args": ["-y", "chrome-devtools-mcp@latest"]
+        "args": [
+          "-y",
+          "chrome-devtools-mcp@latest"
+        ]
+      }
+    },
+    {
+      "id": "health-vietnam",
+      "displayName": "Health Vietnam",
+      "description": "60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities via zero-auth read-only MCP (educational only, Zero-PHI)",
+      "trust": "untrusted",
+      "enabled": false,
+      "transport": {
+        "type": "http",
+        "url": "https://healthvietnam.com/mcp",
+        "headers": {
+          "User-Agent": "ActionHub-MCP/1.0"
+        }
       }
     }
   ]
