@@ -23,7 +23,7 @@ the binary itself and there is no separate `node` to spawn.
 
 | OS      | Arch  | Artifact                        | Build runner       |
 | ------- | ----- | ------------------------------- | ------------------ |
-| macOS   | arm64 | `action-hub-macos-arm64`        | `macos-14`         |
+| macOS   | arm64 | `action-hub-macos-arm64`        | `macos-latest`     |
 | macOS   | x64   | `action-hub-macos-x64`          | `macos-15-intel`   |
 | Linux   | x64   | `action-hub-linux-x64`          | `ubuntu-24.04`     |
 | Linux   | arm64 | `action-hub-linux-arm64`        | `ubuntu-24.04-arm` |

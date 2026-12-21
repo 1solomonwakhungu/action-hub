@@ -36,7 +36,7 @@ jobs:
       matrix:
         include:
           - target: macos-arm64
-            runner: macos-14
+            runner: macos-latest
           - target: macos-x64
             runner: macos-15-intel
           - target: linux-x64
