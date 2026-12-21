@@ -8,7 +8,7 @@
     "url": "https://github.com/1solomonwakhungu/action-hub",
     "source": "github"
   },
-  "websiteUrl": "https://1solomonwakhungu.github.io/action-hub/",
+  "websiteUrl": "https://action-hub.harlo.dev/",
   "packages": [
     {
       "registryType": "npm",

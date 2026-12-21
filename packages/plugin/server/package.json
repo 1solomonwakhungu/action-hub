@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "description": "Meta-MCP server exposing the Action Hub catalog to any MCP host as a single tool",
   "license": "MIT",
-  "homepage": "https://1solomonwakhungu.github.io/action-hub/",
+  "homepage": "https://action-hub.harlo.dev/",
   "bugs": {
     "url": "https://github.com/1solomonwakhungu/action-hub/issues"
   },

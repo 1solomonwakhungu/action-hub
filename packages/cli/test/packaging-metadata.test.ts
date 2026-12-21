@@ -68,7 +68,7 @@ test("publishable npm packages have public access and required metadata", async 
       `${pkg.name} must point repository.url at GitHub`,
     );
     assert.equal(pkg.repository?.directory, dir, `${pkg.name} must set repository.directory to ${dir}`);
-    assert.equal(pkg.homepage, "https://1solomonwakhungu.github.io/action-hub/");
+    assert.equal(pkg.homepage, "https://action-hub.harlo.dev/");
     assert.equal(pkg.bugs?.url, "https://github.com/1solomonwakhungu/action-hub/issues");
     assert.ok(Array.isArray(pkg.keywords) && pkg.keywords.length > 0, `${pkg.name} must define keywords`);
   }

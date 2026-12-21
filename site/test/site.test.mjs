@@ -11,10 +11,12 @@ import { dirname, join } from 'node:path';
 const dist = new URL('../dist/', import.meta.url);
 const html = await readFile(new URL('index.html', dist), 'utf8');
 
-test('every local asset and anchor resolves under the Pages project path', async () => {
-  for (const [, url] of html.matchAll(/(?:src|href|content)="(\/[^"]+)"/g)) {
-    assert.ok(url.startsWith('/action-hub/'), url);
-    await access(new URL(url.slice('/action-hub/'.length), dist));
+test('every local asset and anchor resolves cleanly from site root or subpath', async () => {
+  assert.equal([...html.matchAll(/(?:src|href|content)="(\/[^"]+)"/g)].length, 0, 'Use relative ./ asset paths so both action-hub.harlo.dev and subpath hosts work');
+  const relAssets = [...html.matchAll(/(?:src|href)="(\.\/[^"]+)"/g)].map(([, u]) => u);
+  assert.ok(relAssets.length >= 3, 'Expected relative favicon, stylesheet, and script links');
+  for (const url of relAssets) {
+    await access(new URL(url.slice(2), dist));
   }
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(html.includes(`id="${id}"`), `Missing anchor ${id}`);
