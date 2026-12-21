@@ -8,6 +8,8 @@ Works with **Claude Code**, **Claude Desktop**, **Cursor**, **VS Code**, **Codex
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Explainer Site](https://img.shields.io/badge/docs-explainer%20site-0d1117)](https://1solomonwakhungu.github.io/action-hub/)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-1solomonwakhungu-action-hub-4d5146b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-1solomonwakhungu-action-hub-4d5146b9)
+
 ---
 
 ## Why Action Hub?
