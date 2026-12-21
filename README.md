@@ -6,7 +6,7 @@ Works with **Claude Code**, **Claude Desktop**, **Cursor**, **VS Code**, **Codex
 
 [![Release](https://img.shields.io/github/v/release/1solomonwakhungu/action-hub)](https://github.com/1solomonwakhungu/action-hub/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Explainer Site](https://img.shields.io/badge/docs-explainer%20site-0d1117)](https://1solomonwakhungu.github.io/action-hub/)
+[![Explainer Site](https://img.shields.io/badge/docs-explainer%20site-0d1117)](https://action-hub.harlo.dev/)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-1solomonwakhungu-action-hub-4d5146b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-1solomonwakhungu-action-hub-4d5146b9)
 
 ---
@@ -216,7 +216,7 @@ Tested in an isolated stress harness ([`stress/`](stress/)):
 
 ## Honest Tradeoffs & Known Limitations
 
-Action Hub moves complexity rather than eliminating it. Read the full engineering notes on the [explainer site](https://1solomonwakhungu.github.io/action-hub/#design-notes), [`docs/harness-guides.md`](docs/harness-guides.md), and [`stress/README.md`](stress/README.md):
+Action Hub moves complexity rather than eliminating it. Read the full engineering notes on the [explainer site](https://action-hub.harlo.dev/#design-notes), [`docs/harness-guides.md`](docs/harness-guides.md), and [`stress/README.md`](stress/README.md):
 
 - **Vague / goal-only queries are the hardest retrieval band:** On our 30 hand-written goal-only queries over 15,000 records, `recall@5` is **0.533** with vendored MiniLM + RRF vs. **0.433** BM25 and **0.267** hashed fallback (`stress/goal-only-gate.mjs`). Use `list_servers` or bundles when requests lack domain vocabulary.
 - **Total session tokens include discovery turns:** Failed searches and repeated `load` calls still consume conversation tokens; a small fixed baseline is not a guarantee of lower total session cost on poorly phrased loops.
@@ -256,7 +256,7 @@ action-hub licenses                                   # Print vendored MiniLM + 
 ## Release Status & Docs
 
 - **Current release:** [`v0.1.0`](https://github.com/1solomonwakhungu/action-hub/releases/tag/v0.1.0) — shipped with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (npm & MCP Registry activation, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
-- **Docs:** [Explainer microsite](https://1solomonwakhungu.github.io/action-hub/) · [Status](STATUS.md) · [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) · [Harness Guides](docs/harness-guides.md) · [Telemetry](docs/telemetry.md) · [Releasing](docs/releasing.md) · [Stress & Evals](stress/README.md)
+- **Docs:** [Explainer microsite](https://action-hub.harlo.dev/) · [Status](STATUS.md) · [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) · [Harness Guides](docs/harness-guides.md) · [Telemetry](docs/telemetry.md) · [Releasing](docs/releasing.md) · [Stress & Evals](stress/README.md)
 
 ## License
 

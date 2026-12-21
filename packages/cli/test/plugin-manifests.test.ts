@@ -117,7 +117,7 @@ test("Codex marketplace and plugin manifests resolve consistently within the rep
   assert.deepEqual(codexPlugin.author, legacyPlugin.author);
   assert.equal(codexPlugin.license, "MIT");
   assert.equal(codexPlugin.repository, "https://github.com/1solomonwakhungu/action-hub");
-  assert.equal(codexPlugin.homepage, "https://1solomonwakhungu.github.io/action-hub/");
+  assert.equal(codexPlugin.homepage, "https://action-hub.harlo.dev/");
   assert.equal(codexPlugin.interface.displayName, "Action Hub");
   assert.ok(codexPlugin.interface.defaultPrompt.length > 0);
 

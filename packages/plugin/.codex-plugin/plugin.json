@@ -6,7 +6,7 @@
     "name": "Solomon Wakhungu",
     "url": "https://github.com/1solomonwakhungu"
   },
-  "homepage": "https://1solomonwakhungu.github.io/action-hub/",
+  "homepage": "https://action-hub.harlo.dev/",
   "repository": "https://github.com/1solomonwakhungu/action-hub",
   "license": "MIT",
   "keywords": [
@@ -31,7 +31,7 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://1solomonwakhungu.github.io/action-hub/",
+    "websiteURL": "https://action-hub.harlo.dev/",
     "defaultPrompt": [
       "Search Action Hub for a tool to open a pull request, load its schema, and show the required fields.",
       "List the connected MCP servers in Action Hub and their main capabilities.",
