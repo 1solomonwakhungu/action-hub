@@ -253,7 +253,7 @@ action-hub licenses                                   # Print vendored MiniLM + 
 
 ## Release Status & Docs
 
-- **Current release:** see the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest). It ships with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (npm & MCP Registry activation, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
+- **Current release:** see the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest). It ships with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (MCP Registry listing, automated npm releases, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
 - **Docs:** [Explainer microsite](https://action-hub.harlo.dev/) · [Status](STATUS.md) · [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) · [Harness Guides](docs/harness-guides.md) · [Telemetry](docs/telemetry.md) · [Releasing](docs/releasing.md) · [Stress & Evals](stress/README.md)
 
 ## License

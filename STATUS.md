@@ -1,6 +1,7 @@
 # Status
 
-Last updated: 2026-10-17 (covers `main` through `fd47602`, #111)
+Last updated: 2026-12-25 (npm status only; the rest covers `main` through
+`fd47602`, #111, 2026-10-17)
 
 ## Where things stand
 
@@ -15,7 +16,7 @@ explainer site is live on GitHub Pages.
 carries binaries for macOS (arm64, x64), Linux (x64, arm64), and Windows (x64),
 plus `SHA256SUMS.txt`, the Homebrew formula, winget manifests, and
 `THIRD_PARTY_LICENSES.txt`. `core-v0.1.0` and `mcp-server-v0.1.0` were tagged
-alongside it. Nothing is on npm yet.
+alongside it. The npm packages came later, starting with 0.2.1.
 
 **Verified on `main` (local run, Node 22):**
 
@@ -121,8 +122,8 @@ they closed.
 1. **Automated npm publishing.** 0.2.1 is on npm, published by hand. Release
    automation is live (#109): release-please keeps a `chore: release main` PR
    open, and merging it tags, builds, and attaches the binaries. The npm job
-   skips until Trusted Publishing is set up for the three packages. CI does
-   not run on the release PR automatically; close and reopen it first. See
+   skips while no `NPM_TOKEN` secret is set. The plan is to move it to Trusted
+   Publishing, which also needs a workflow change. CI does not run on the release PR automatically; close and reopen it first. See
    `docs/releasing.md`.
 2. **Editor extensions (#20, open).** One-click extensions for VS Code,
    Cursor, and JetBrains. Each would register Action Hub as the meta-MCP

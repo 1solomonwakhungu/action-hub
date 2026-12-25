@@ -137,8 +137,9 @@ The `@action-hub/cli` package exposes the `action-hub` bin via
 standalone binaries are an additional channel, not a replacement.
 
 `scripts/publish-npm.mjs` publishes the packages listed in
-`release-please-config.json` in dependency order, with npm provenance. It is
-safe to re-run: it skips a package that
+`release-please-config.json` in dependency order. The release workflow
+passes `--provenance`; a publish by hand has none. The script is safe to re-run:
+it skips a package that
 
 - is marked `"private": true`,
 - depends on a private workspace package, or on one through a `*` range
