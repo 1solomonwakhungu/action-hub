@@ -131,8 +131,11 @@
     <section id="install" class="section wrap" aria-labelledby="install-title">
       <div class="section-heading"><div><p class="eyebrow">04 / GET STARTED</p><h2 id="install-title">Try the capability layer.<br>Keep your MCP host.</h2></div><p class="heading-aside">A standalone binary includes the runtime, CLI, and MCP server. Or build from source with Node.js 20.11+.</p></div>
       <div class="install-grid">
-        <div class="install-card"><div class="card-heading"><h3>macOS / Linux</h3><button id="copy-install" class="copy-button" type="button" hidden aria-label="Copy Homebrew install commands">{{icon:copy}} Copy</button></div><pre><code id="install-command">brew tap 1solomonwakhungu/tap
-brew install action-hub</code></pre><p id="copy-status" class="micro" role="status"></p><h3>Windows</h3><pre><code>winget install SolomonWakhungu.ActionHub</code></pre><p>Prefer a binary download? Use the <a href="https://github.com/1solomonwakhungu/action-hub/releases/latest">latest release</a> and verify <code>SHA256SUMS.txt</code>.</p></div>
+        <div class="install-card"><div class="card-heading"><h3>macOS (Apple silicon)</h3><button id="copy-install" class="copy-button" type="button" hidden aria-label="Copy install commands">{{icon:copy}} Copy</button></div><pre><code id="install-command">curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/action-hub-macos-arm64
+curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/SHA256SUMS.txt
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+chmod +x action-hub-macos-arm64
+sudo mv action-hub-macos-arm64 /usr/local/bin/action-hub</code></pre><p id="copy-status" class="micro" role="status"></p><h3>Intel Mac, Linux, and Windows</h3><p>Download the binary for your system from the <a href="https://github.com/1solomonwakhungu/action-hub/releases/latest">latest release</a> and verify it with <code>SHA256SUMS.txt</code>.</p></div>
         <div class="setup-steps"><div><span class="step-number">1</span><p><strong>Onboard in 60 seconds via the CLI.</strong> Auto-discover existing MCP servers and skills, wire your harness (with automatic <code>.bak</code> backup), and measure real token savings with <code>init</code>, or run each step individually:</p></div><pre><code>action-hub init --harness claude-code
 
 # Or step by step:
