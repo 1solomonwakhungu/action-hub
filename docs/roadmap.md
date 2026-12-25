@@ -1,6 +1,6 @@
 # Roadmap
 
-Current shipped release: [`v0.1.0`](https://github.com/1solomonwakhungu/action-hub/releases/tag/v0.1.0). See [`STATUS.md`](../STATUS.md) for the detailed shipped PR ledger and test verification counts.
+Current shipped release: see the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest). See [`STATUS.md`](../STATUS.md) for the detailed shipped PR ledger and test verification counts.
 
 ## Implemented
 
