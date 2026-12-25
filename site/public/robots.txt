@@ -1,0 +1,19 @@
+User-Agent: Googlebot
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: *
+Allow: /
+
+Sitemap: https://action-hub.harlo.dev/sitemap.xml
