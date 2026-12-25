@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { spawnSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -71,6 +72,23 @@ test("publishable npm packages have public access and required metadata", async 
     assert.equal(pkg.homepage, "https://action-hub.harlo.dev/");
     assert.equal(pkg.bugs?.url, "https://github.com/1solomonwakhungu/action-hub/issues");
     assert.ok(Array.isArray(pkg.keywords) && pkg.keywords.length > 0, `${pkg.name} must define keywords`);
+  }
+});
+
+test("npm tarballs include the license and a README", async () => {
+  const license = await readFile(resolve(repoRoot, "LICENSE"), "utf8");
+  for (const dir of ["packages/core", "packages/plugin/server", "packages/cli"]) {
+    const res = spawnSync("npm", ["pack", "--dry-run", "--json", "--ignore-scripts", "--workspace", dir], {
+      cwd: repoRoot,
+      encoding: "utf8",
+      shell: process.platform === "win32",
+    });
+    assert.equal(res.status, 0, res.stderr);
+    const [tarball] = JSON.parse(res.stdout) as Array<{ files: Array<{ path: string }> }>;
+    const files = tarball!.files.map((file) => file.path);
+    assert.ok(files.includes("LICENSE"), `${dir} tarball must include LICENSE`);
+    assert.ok(files.includes("README.md"), `${dir} tarball must include README.md`);
+    assert.equal(await readFile(resolve(repoRoot, dir, "LICENSE"), "utf8"), license);
   }
 });
 
