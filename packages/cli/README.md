@@ -1,6 +1,6 @@
 # @action-hub/cli
 
-The `action-hub` command for [Action Hub](https://github.com/1solomonwakhungu/action-hub), which puts one fixed MCP tool in front of all your MCP servers and skills. Requires Node.js 20.11 or later.
+The `action-hub` command for [Action Hub](https://github.com/1solomonwakhungu/action-hub), which puts one fixed MCP tool in front of all your MCP servers and skills. Requires Node.js 22.12 or later.
 
 ```bash
 action-hub init --harness claude-code   # import existing servers and configure a host
