@@ -470,6 +470,19 @@ export async function runServer(): Promise<void> {
     process.on("SIGINT", shutdown);
     process.on("SIGTERM", shutdown);
     transport.onclose = shutdown;
+    // StdioServerTransport does not watch for EOF, and connected downstream
+    // servers keep the process alive after the client is gone. Requests already
+    // received are answered first; each one has its own execution timeout.
+    const { _requestHandlerAbortControllers: inFlight } = server.server as unknown as {
+      _requestHandlerAbortControllers?: Map<unknown, unknown>;
+    };
+    process.stdin.once("end", () => {
+      const drain = () => {
+        if (inFlight?.size) setTimeout(drain, 50);
+        else shutdown();
+      };
+      setImmediate(drain);
+    });
   });
 }
 
