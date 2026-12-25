@@ -12,7 +12,7 @@
     "site"
   ],
   "engines": {
-    "node": ">=20.11.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "build": "npm run build --workspaces --if-present",

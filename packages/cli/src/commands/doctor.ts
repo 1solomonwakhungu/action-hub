@@ -170,11 +170,11 @@ export async function doctorCommand(options: DoctorOptions = {}): Promise<number
   const nodeVersion = process.version;
   const major = parseInt(nodeVersion.slice(1).split(".")[0] ?? "0", 10);
   const minor = parseInt(nodeVersion.slice(1).split(".")[1] ?? "0", 10);
-  const nodeOk = major > 20 || (major === 20 && minor >= 11);
+  const nodeOk = major > 22 || (major === 22 && minor >= 12);
   if (nodeOk) {
-    console.log(`✔ Node.js runtime: ${nodeVersion} (compatible >= v20.11.0)`);
+    console.log(`✔ Node.js runtime: ${nodeVersion} (compatible >= v22.12.0)`);
   } else {
-    console.log(`✖ Node.js runtime: ${nodeVersion} (INCOMPATIBLE: requires >= v20.11.0)`);
+    console.log(`✖ Node.js runtime: ${nodeVersion} (INCOMPATIBLE: requires >= v22.12.0)`);
     criticalFailures++;
   }
 

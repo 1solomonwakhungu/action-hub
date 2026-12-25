@@ -63,7 +63,7 @@ action-hub --version
 > <details>
 > <summary>Other install options (build from source, MCP Registry & directories)</summary>
 >
-> **Build from source (Node.js 20.11+):**
+> **Build from source (Node.js 22.12+):**
 > ```bash
 > git clone https://github.com/1solomonwakhungu/action-hub.git
 > cd action-hub

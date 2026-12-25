@@ -129,7 +129,7 @@
     </section>
 
     <section id="install" class="section wrap" aria-labelledby="install-title">
-      <div class="section-heading"><div><p class="eyebrow">04 / GET STARTED</p><h2 id="install-title">Try the capability layer.<br>Keep your MCP host.</h2></div><p class="heading-aside">A standalone binary includes the runtime, CLI, and MCP server. Or build from source with Node.js 20.11+.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">04 / GET STARTED</p><h2 id="install-title">Try the capability layer.<br>Keep your MCP host.</h2></div><p class="heading-aside">A standalone binary includes the runtime, CLI, and MCP server. Or build from source with Node.js 22.12+.</p></div>
       <div class="install-grid">
         <div class="install-card"><div class="card-heading"><h3>macOS (Apple silicon)</h3><button id="copy-install" class="copy-button" type="button" hidden aria-label="Copy install commands">{{icon:copy}} Copy</button></div><pre><code id="install-command">curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/action-hub-macos-arm64
 curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/SHA256SUMS.txt
@@ -144,7 +144,7 @@ action-hub harness claude-code install --write
 action-hub doctor</code></pre><div><span class="step-number">2</span><p><strong>Share one daemon across multiple hosts.</strong> Start the local authenticated daemon once and point Claude Code, Cursor, Codex, VS Code, OpenCode, or <code>pi</code> at it with <code>--daemon</code>:</p></div><pre><code>action-hub daemon start
 action-hub harness cursor install --daemon --write</code></pre><a class="text-link" href="https://github.com/1solomonwakhungu/action-hub#shared-daemon-mode">Multiple hosts? See shared daemon mode {{icon:arrow-up-right}}</a></div>
       </div>
-      <details class="source-install"><summary>Build from source <span>Node.js 20.11+ {{icon:code}}</span></summary><pre><code>git clone https://github.com/1solomonwakhungu/action-hub.git
+      <details class="source-install"><summary>Build from source <span>Node.js 22.12+ {{icon:code}}</span></summary><pre><code>git clone https://github.com/1solomonwakhungu/action-hub.git
 cd action-hub
 npm install
 npm run build

@@ -7,7 +7,7 @@ server, so end users run `action-hub` without installing Node.
 
 ## Why Node SEA
 
-The repository is an ESM monorepo already targeting Node ≥ 20.11. Node SEA is
+The repository is an ESM monorepo already targeting Node ≥ 22.12. Node SEA is
 the first-party, maintenance-free way to produce a single-file executable from
 that runtime, with no bundled third-party runtime forks to track. The CLI and
 MCP server are bundled into one CommonJS file with esbuild, then embedded into a
