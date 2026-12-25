@@ -61,16 +61,7 @@ action-hub --version
 > Binaries for **macOS (`arm64`, `x64`)**, **Linux (`x64`, `arm64`)**, and **Windows (`x64`)** plus `action-hub.rb` (Homebrew formula) and `winget-manifests.tar.gz` are attached to the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest).
 >
 > <details>
-> <summary>Other install options (Homebrew formula, build from source, MCP Registry & directories)</summary>
->
-> **Homebrew (from release formula or tap):**
-> ```bash
-> # Directly from the release asset:
-> curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/action-hub.rb
-> brew install --formula ./action-hub.rb
-> # Or via tap (when published):
-> brew tap 1solomonwakhungu/tap && brew install action-hub
-> ```
+> <summary>Other install options (build from source, MCP Registry & directories)</summary>
 >
 > **Build from source (Node.js 20.11+):**
 > ```bash
@@ -255,7 +246,7 @@ action-hub licenses                                   # Print vendored MiniLM + 
 
 ## Release Status & Docs
 
-- **Current release:** [`v0.1.0`](https://github.com/1solomonwakhungu/action-hub/releases/tag/v0.1.0) — shipped with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (npm & MCP Registry activation, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
+- **Current release:** see the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest). It ships with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (npm & MCP Registry activation, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
 - **Docs:** [Explainer microsite](https://action-hub.harlo.dev/) · [Status](STATUS.md) · [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) · [Harness Guides](docs/harness-guides.md) · [Telemetry](docs/telemetry.md) · [Releasing](docs/releasing.md) · [Stress & Evals](stress/README.md)
 
 ## License

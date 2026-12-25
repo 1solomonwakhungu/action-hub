@@ -45,7 +45,7 @@ test('source-backed limitations and evaluation distinctions stay visible', () =>
 
 test('accessible interactions have static fallbacks and reduced-motion support', async () => {
   assert.ok(html.includes('aria-live="polite"'));
-  assert.ok(html.includes('aria-label="Copy Homebrew install commands"'));
+  assert.ok(html.includes('aria-label="Copy install commands"'));
   assert.equal((html.match(/data-step=/g) || []).length, 3);
   assert.ok(html.includes('id="step-detail"'));
   assert.ok(html.includes('class="skip-link"'));

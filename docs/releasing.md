@@ -106,13 +106,9 @@ The formula installs the correct binary per OS/arch from the release and
 verifies its SHA-256. To publish it to a tap, set a `HOMEBREW_TAP_TOKEN`
 repository secret (a PAT with `contents:write` on `1solomonwakhungu/homebrew-tap`).
 When present, the release workflow commits the regenerated formula to that tap.
-Without the secret the step is skipped — the formula is still attached to the
-release, and users can `brew install --formula ./action-hub.rb`.
-
-```bash
-brew tap 1solomonwakhungu/tap
-brew install action-hub
-```
+Without the secret the step is skipped and the formula is only attached to the
+release. The secret is not set today, so the tap has no `action-hub` formula and
+`brew install` does not work yet.
 
 ## Winget
 
