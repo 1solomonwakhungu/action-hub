@@ -118,11 +118,10 @@ they closed.
 
 ## Next
 
-1. **npm publishing.** Release automation is live (#109): release-please
-   keeps a `chore: release main` PR open, and merging it tags, builds, and
-   attaches the binaries. The npm job publishes nothing until an `NPM_TOKEN`
-   secret exists, the `@action-hub` npm scope is created, and
-   `@action-hub/core` and `@action-hub/mcp-server` stop being private. CI does
+1. **Automated npm publishing.** 0.2.1 is on npm, published by hand. Release
+   automation is live (#109): release-please keeps a `chore: release main` PR
+   open, and merging it tags, builds, and attaches the binaries. The npm job
+   skips until Trusted Publishing is set up for the three packages. CI does
    not run on the release PR automatically; close and reopen it first. See
    `docs/releasing.md`.
 2. **Editor extensions (#20, open).** One-click extensions for VS Code,

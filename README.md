@@ -43,9 +43,16 @@ The model sees one tool with three core operations plus discovery helpers:
 
 ## Quickstart (60 Seconds)
 
-Action Hub ships as a **zero-dependency standalone binary** (Node SEA) bundling the runtime, CLI, in-process MCP server, and vendored MiniLM model — no Node.js installation required.
+### 1. Install
 
-### 1. Install the binary
+**With npm (Node.js 22.12+):**
+
+```bash
+npm install -g @action-hub/cli
+action-hub --version
+```
+
+**Without Node.js:** Action Hub also ships as a standalone binary (Node SEA) with the runtime, CLI, in-process MCP server and MiniLM model inside.
 
 **macOS (Apple Silicon) — direct verified download:**
 
@@ -70,7 +77,7 @@ action-hub --version
 > npm install && npm run build && npm test
 > ```
 >
-> **MCP Registry & directory manifests:** Official MCP Registry (`server.json`), Glama (`glama.json`), and Smithery (`smithery.yaml`, `Dockerfile`) metadata are maintained in-repo. `@action-hub/cli` npm publishing and Official MCP Registry sync are ready once the `@action-hub` npm scope and `NPM_TOKEN` are active; see [`docs/releasing.md`](docs/releasing.md).
+> **MCP Registry & directory manifests:** Official MCP Registry (`server.json`), Glama (`glama.json`), and Smithery (`smithery.yaml`, `Dockerfile`) metadata are maintained in-repo. The Official MCP Registry entry has not been submitted yet; see [`docs/releasing.md`](docs/releasing.md).
 > </details>
 
 ### 2. Onboard in one command (or step by step)

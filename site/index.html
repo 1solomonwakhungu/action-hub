@@ -129,13 +129,13 @@
     </section>
 
     <section id="install" class="section wrap" aria-labelledby="install-title">
-      <div class="section-heading"><div><p class="eyebrow">04 / GET STARTED</p><h2 id="install-title">Try the capability layer.<br>Keep your MCP host.</h2></div><p class="heading-aside">A standalone binary includes the runtime, CLI, and MCP server. Or build from source with Node.js 22.12+.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">04 / GET STARTED</p><h2 id="install-title">Try the capability layer.<br>Keep your MCP host.</h2></div><p class="heading-aside">Install from npm with Node.js 22.12+, or use the standalone binary, which needs no Node.js.</p></div>
       <div class="install-grid">
-        <div class="install-card"><div class="card-heading"><h3>macOS (Apple silicon)</h3><button id="copy-install" class="copy-button" type="button" hidden aria-label="Copy install commands">{{icon:copy}} Copy</button></div><pre><code id="install-command">curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/action-hub-macos-arm64
+        <div class="install-card"><div class="card-heading"><h3>npm (Node.js 22.12+)</h3><button id="copy-install" class="copy-button" type="button" hidden aria-label="Copy install commands">{{icon:copy}} Copy</button></div><pre><code id="install-command">npm install -g @action-hub/cli</code></pre><p id="copy-status" class="micro" role="status"></p><h3>macOS (Apple silicon) binary</h3><pre><code>curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/action-hub-macos-arm64
 curl -LO https://github.com/1solomonwakhungu/action-hub/releases/latest/download/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 chmod +x action-hub-macos-arm64
-sudo mv action-hub-macos-arm64 /usr/local/bin/action-hub</code></pre><p id="copy-status" class="micro" role="status"></p><h3>Intel Mac, Linux, and Windows</h3><p>Download the binary for your system from the <a href="https://github.com/1solomonwakhungu/action-hub/releases/latest">latest release</a> and verify it with <code>SHA256SUMS.txt</code>.</p></div>
+sudo mv action-hub-macos-arm64 /usr/local/bin/action-hub</code></pre><h3>Intel Mac, Linux, and Windows</h3><p>Download the binary for your system from the <a href="https://github.com/1solomonwakhungu/action-hub/releases/latest">latest release</a> and verify it with <code>SHA256SUMS.txt</code>.</p></div>
         <div class="setup-steps"><div><span class="step-number">1</span><p><strong>Onboard in 60 seconds via the CLI.</strong> Auto-discover existing MCP servers and skills, wire your harness (with automatic <code>.bak</code> backup), and measure real token savings with <code>init</code>, or run each step individually:</p></div><pre><code>action-hub init --harness claude-code
 
 # Or step by step:
@@ -150,7 +150,7 @@ npm install
 npm run build
 npm test</code></pre><a href="https://github.com/1solomonwakhungu/action-hub#quickstart-60-seconds">Full quickstart guide {{icon:arrow-up-right}}</a></details>
     </section>
-    <section class="closing wrap"><div><p class="eyebrow">BUILT IN THE OPEN</p><h2>Inspect the code.<br>Challenge the tradeoffs.</h2><p>v0.1.0 is shipped with standalone binaries, shared daemon mode, OAuth 2.0, and 440+ passing tests. Inspect the implementation and roadmap before relying on any capability.</p></div><div class="closing-links"><a class="button primary" href="https://github.com/1solomonwakhungu/action-hub">{{icon:mark-github}} View Action Hub on GitHub {{icon:arrow-up-right}}</a><a class="text-link" href="https://github.com/1solomonwakhungu/action-hub/blob/main/docs/roadmap.md">Implementation &amp; roadmap {{icon:arrow-up-right}}</a></div></section>
+    <section class="closing wrap"><div><p class="eyebrow">BUILT IN THE OPEN</p><h2>Inspect the code.<br>Challenge the tradeoffs.</h2><p>Action Hub ships on npm and as standalone binaries, with a shared daemon mode, OAuth 2.0, and 440+ passing tests. Inspect the implementation and roadmap before relying on any capability.</p></div><div class="closing-links"><a class="button primary" href="https://github.com/1solomonwakhungu/action-hub">{{icon:mark-github}} View Action Hub on GitHub {{icon:arrow-up-right}}</a><a class="text-link" href="https://github.com/1solomonwakhungu/action-hub/blob/main/docs/roadmap.md">Implementation &amp; roadmap {{icon:arrow-up-right}}</a></div></section>
   </main>
   <footer class="wrap"><a class="brand" href="#main">{{icon:workflow}} Action Hub</a><p>A searchable capability layer, not another agent harness.</p><a href="https://github.com/1solomonwakhungu/action-hub/blob/main/LICENSE">MIT license {{icon:arrow-up-right}}</a></footer>
 </body>
