@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/1solomonwakhungu/action-hub/compare/core-v0.2.0...core-v0.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **cli:** require Node.js 22.12 or later ([#140](https://github.com/1solomonwakhungu/action-hub/issues/140)) ([1a8662c](https://github.com/1solomonwakhungu/action-hub/commit/1a8662c7264be4fa13337bb9f2b259cdae99bd17))
+
 ## [0.2.0](https://github.com/1solomonwakhungu/action-hub/compare/core-v0.1.0...core-v0.2.0) (2026-11-22)
 
 

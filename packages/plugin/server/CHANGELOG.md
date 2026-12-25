@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.2.1](https://github.com/1solomonwakhungu/action-hub/compare/mcp-server-v0.2.0...mcp-server-v0.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **cli:** require Node.js 22.12 or later ([#140](https://github.com/1solomonwakhungu/action-hub/issues/140)) ([1a8662c](https://github.com/1solomonwakhungu/action-hub/commit/1a8662c7264be4fa13337bb9f2b259cdae99bd17))
+* **server:** exit when the stdio client closes stdin ([#135](https://github.com/1solomonwakhungu/action-hub/issues/135)) ([cf3e6bc](https://github.com/1solomonwakhungu/action-hub/commit/cf3e6bcb4aa002eed75d58cf54fd45c937d6309b))
+* **server:** start when launched through the installed action-hub-mcp bin ([#136](https://github.com/1solomonwakhungu/action-hub/issues/136)) ([5c7f2a5](https://github.com/1solomonwakhungu/action-hub/commit/5c7f2a5bd0ad991d20cd6c243c57eb2f27e83359))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @action-hub/core bumped from 0.2.0 to 0.2.1
+
 ## [0.2.0](https://github.com/1solomonwakhungu/action-hub/compare/mcp-server-v0.1.0...mcp-server-v0.2.0) (2026-11-22)
 
 
