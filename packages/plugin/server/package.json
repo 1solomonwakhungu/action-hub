@@ -1,6 +1,6 @@
 {
   "name": "@action-hub/mcp-server",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Meta-MCP server exposing the Action Hub catalog to any MCP host as a single tool",
   "license": "MIT",
   "homepage": "https://action-hub.harlo.dev/",
@@ -53,7 +53,7 @@
     "test": "npm run build && node --import ../../../test-isolation.mjs --test test/*.test.ts"
   },
   "dependencies": {
-    "@action-hub/core": "0.2.0",
+    "@action-hub/core": "0.2.1",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@opentelemetry/api": "^1.10.0",
     "zod": "^4.6.7"

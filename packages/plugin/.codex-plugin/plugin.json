@@ -1,6 +1,6 @@
 {
   "name": "action-hub",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "One fixed, cache-stable MCP tool with offline hybrid semantic search, lazy activation, and a shared multi-harness daemon for MCP servers and skills.",
   "author": {
     "name": "Solomon Wakhungu",
