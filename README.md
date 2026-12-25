@@ -43,9 +43,16 @@ The model sees one tool with three core operations plus discovery helpers:
 
 ## Quickstart (60 Seconds)
 
-Action Hub ships as a **zero-dependency standalone binary** (Node SEA) bundling the runtime, CLI, in-process MCP server, and vendored MiniLM model — no Node.js installation required.
+### 1. Install
 
-### 1. Install the binary
+**With npm (Node.js 22.12+):**
+
+```bash
+npm install -g @action-hub/cli
+action-hub --version
+```
+
+**Without Node.js:** Action Hub also ships as a standalone binary (Node SEA) with the runtime, CLI, in-process MCP server and MiniLM model inside.
 
 **macOS (Apple Silicon) — direct verified download:**
 
@@ -70,7 +77,7 @@ action-hub --version
 > npm install && npm run build && npm test
 > ```
 >
-> **MCP Registry & directory manifests:** Official MCP Registry (`server.json`), Glama (`glama.json`), and Smithery (`smithery.yaml`, `Dockerfile`) metadata are maintained in-repo. `@action-hub/cli` npm publishing and Official MCP Registry sync are ready once the `@action-hub` npm scope and `NPM_TOKEN` are active; see [`docs/releasing.md`](docs/releasing.md).
+> **MCP Registry & directory manifests:** Official MCP Registry (`server.json`), Glama (`glama.json`), and Smithery (`smithery.yaml`, `Dockerfile`) metadata are maintained in-repo. The Official MCP Registry entry has not been submitted yet; see [`docs/releasing.md`](docs/releasing.md).
 > </details>
 
 ### 2. Onboard in one command (or step by step)
@@ -246,7 +253,7 @@ action-hub licenses                                   # Print vendored MiniLM + 
 
 ## Release Status & Docs
 
-- **Current release:** see the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest). It ships with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (npm & MCP Registry activation, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
+- **Current release:** see the [latest release](https://github.com/1solomonwakhungu/action-hub/releases/latest). It ships with the core `search` / `load` / `execute` loop, standalone Node SEA binaries across 5 OS/arch targets, shared daemon mode, OAuth 2.0, Streamable HTTP, and 440+ passing tests. See [`STATUS.md`](STATUS.md) for the full shipped ledger and [`docs/roadmap.md`](docs/roadmap.md) for upcoming work (MCP Registry listing, automated npm releases, editor extensions [#20](https://github.com/1solomonwakhungu/action-hub/issues/20)).
 - **Docs:** [Explainer microsite](https://action-hub.harlo.dev/) · [Status](STATUS.md) · [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) · [Harness Guides](docs/harness-guides.md) · [Telemetry](docs/telemetry.md) · [Releasing](docs/releasing.md) · [Stress & Evals](stress/README.md)
 
 ## License

@@ -62,7 +62,8 @@ action-hub harness codex install --write --config ~/.config/action-hub/servers.j
 The supported targets are `claude-code`, `claude-desktop`, `cursor`, `codex`,
 `opencode`, `pi`, and `vscode`. Zed and Windsurf are covered by the manual
 snippets below, which remain the fallback for every harness. If the CLI is not
-on your `PATH`, run the same commands via
+on your `PATH`, install it with `npm install -g @action-hub/cli`. From a source
+checkout, run the same commands via
 `node <ABSOLUTE_PATH_TO_ACTION_HUB>/packages/cli/dist/index.js harness ...`.
 
 Replace `<ABSOLUTE_PATH_TO_ACTION_HUB>` with the absolute path to your checkout

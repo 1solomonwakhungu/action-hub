@@ -33,7 +33,7 @@ Current shipped release: see the [latest release](https://github.com/1solomonwak
 
 ## Next / Planned
 
-- **npm (`@action-hub/cli`) & Official MCP Registry (`server.json`) publishing activation** — enable one-command `npx` usage and automated Official MCP Registry updates once the `@action-hub` npm scope and `NPM_TOKEN` are active (packaging and release automation are prepped in-repo; see [`docs/releasing.md`](releasing.md))
+- **Official MCP Registry (`server.json`) listing and automated npm releases**: the packages are on npm since 0.2.1, published by hand. Next is npm Trusted Publishing from the release workflow, plus the first registry submission (see [`docs/releasing.md`](releasing.md))
 - **Richer host & editor integrations ([#20](https://github.com/1solomonwakhungu/action-hub/issues/20))** — first-class extensions for VS Code, Cursor, and JetBrains with daemon status, capability browsing, permission controls, and surfacing per-server OAuth/auth state directly to hosts
 - **Deterministic total-session token-budget benchmark** — reproducible end-to-end benchmark measuring full multi-turn session token cost (baseline + `list_servers` + `search` + `load` + false-positive search retries) against real MCP server schemas
 - **Expanding held-out abstention & goal-only evaluation sets** — grow the held-out negative and goal-only corpora to validate default abstention behavior across broader domains and tune vague-query retrieval without regressing precision

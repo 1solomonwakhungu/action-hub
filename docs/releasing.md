@@ -137,8 +137,9 @@ The `@action-hub/cli` package exposes the `action-hub` bin via
 standalone binaries are an additional channel, not a replacement.
 
 `scripts/publish-npm.mjs` publishes the packages listed in
-`release-please-config.json` in dependency order, with npm provenance. It is
-safe to re-run: it skips a package that
+`release-please-config.json` in dependency order. The release workflow
+passes `--provenance`; a publish by hand has none. The script is safe to re-run:
+it skips a package that
 
 - is marked `"private": true`,
 - depends on a private workspace package, or on one through a `*` range
@@ -146,10 +147,19 @@ safe to re-run: it skips a package that
 - already has that exact version on the registry.
 
 `@action-hub/core`, `@action-hub/mcp-server`, and `@action-hub/cli` are all
-public (`"publishConfig": { "access": "public" }`) and ready to publish via
-`scripts/publish-npm.mjs` once the `@action-hub` scope exists on npm and the
-`NPM_TOKEN` repository secret is configured. Preview what would happen with
-`npm run build && node scripts/publish-npm.mjs --dry-run`.
+public (`"publishConfig": { "access": "public" }`) and on npm since 0.2.1.
+The release workflow does not publish them yet, because no `NPM_TOKEN` secret is
+set. Until Trusted Publishing is configured, publish each release by hand from a
+clean clone of its `v*` tag:
+
+```bash
+npm ci && npm run build
+node scripts/publish-npm.mjs --dry-run
+npm login
+node scripts/publish-npm.mjs
+```
+
+The npm account needs two-factor authentication turned on.
 
 ## Official MCP Registry
 

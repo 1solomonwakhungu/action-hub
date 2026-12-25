@@ -30,6 +30,6 @@ copyButton.addEventListener('click', async () => {
     await navigator.clipboard.writeText(document.querySelector('#install-command').textContent);
     status.textContent = 'Copied to clipboard.';
   } catch {
-    status.textContent = 'Copy unavailable. Select the command below.';
+    status.textContent = 'Copy unavailable. Select the npm command above.';
   }
 });
